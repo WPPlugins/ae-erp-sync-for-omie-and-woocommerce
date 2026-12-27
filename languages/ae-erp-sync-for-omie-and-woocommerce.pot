@@ -1,0 +1,2680 @@
+# Copyright (C) 2026 AEPress
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-26T02:29:11+00:00\n"
+"Project-Id-Version: AE ERP Sync for Omie and WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ae-erp-sync-for-omie-and-woocommerce\n"
+"X-Domain: ae-erp-sync-for-omie-and-woocommerce\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: ae-erp-sync-for-omie-and-woocommerce.php:3
+msgid "AE ERP Sync for Omie and WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: ae-erp-sync-for-omie-and-woocommerce.php:4
+msgid "https://aepress.com.br/plugins/ae-erp-sync-for-omie-and-woocommerce/"
+msgstr ""
+
+#. Description of the plugin
+#: ae-erp-sync-for-omie-and-woocommerce.php:5
+msgid "Connects WooCommerce to the Omie ERP: customers, products and paid orders go to Omie through a queue with automatic retries; the NF-e invoice (DANFE and XML), order stage and stock come back to the store."
+msgstr ""
+
+#. Author of the plugin
+#: ae-erp-sync-for-omie-and-woocommerce.php:12
+msgid "AEPress"
+msgstr ""
+
+#. Author URI of the plugin
+#: ae-erp-sync-for-omie-and-woocommerce.php:13
+msgid "https://aepress.com.br/"
+msgstr ""
+
+#: ae-erp-sync-for-omie-and-woocommerce.php:45
+msgid "AE ERP Sync for Omie and WooCommerce needs WooCommerce to be active."
+msgstr ""
+
+#: ae-erp-sync-for-omie-and-woocommerce.php:59
+#: includes/admin.php:203
+#: includes/class-aeeso-integracao.php:190
+#: includes/funcoes.php:175
+#: includes/produtos.php:614
+msgid "Settings"
+msgstr ""
+
+#: ae-erp-sync-for-omie-and-woocommerce.php:65
+msgid "Plugin site"
+msgstr ""
+
+#: ae-erp-sync-for-omie-and-woocommerce.php:66
+#: includes/funcoes.php:171
+msgid "Support"
+msgstr ""
+
+#: includes/admin.php:17
+msgid "Integrated"
+msgstr ""
+
+#: includes/admin.php:17
+msgid "Invoiced"
+msgstr ""
+
+#: includes/admin.php:18
+msgid "Cancelled"
+msgstr ""
+
+#: includes/admin.php:18
+msgid "Cancelled in Omie"
+msgstr ""
+
+#. translators: %s: Omie product code
+#: includes/admin.php:19
+#: includes/admin.php:241
+#: includes/produtos.php:713
+msgid "Error"
+msgstr ""
+
+#: includes/admin.php:20
+msgid "Not integrated"
+msgstr ""
+
+#. translators: %s: Omie order number
+#: includes/admin.php:23
+#, php-format
+msgid "order no. %s"
+msgstr ""
+
+#: includes/admin.php:24
+msgid "other environment or imported history: not sent by this store"
+msgstr ""
+
+#: includes/admin.php:25
+msgid "test environment"
+msgstr ""
+
+#. translators: %s: order stage in Omie
+#: includes/admin.php:27
+#, php-format
+msgid "stage: %s"
+msgstr ""
+
+#. translators: 1: IBS amount, 2: CBS amount
+#: includes/admin.php:33
+#, php-format
+msgid "IBS %1$s · CBS %2$s"
+msgstr ""
+
+#: includes/admin.php:36
+msgid "no invoice yet"
+msgstr ""
+
+#: includes/admin.php:41
+#: includes/admin.php:250
+msgid "Retry"
+msgstr ""
+
+#: includes/admin.php:42
+msgid "Refresh from Omie"
+msgstr ""
+
+#: includes/admin.php:42
+msgid "Fetches the status, stage and invoice of this order from Omie"
+msgstr ""
+
+#: includes/admin.php:43
+#: includes/produtos.php:724
+msgid "Send to Omie"
+msgstr ""
+
+#. translators: %s: store order statuses
+#: includes/admin.php:45
+#, php-format
+msgid "goes to Omie when the status is %s"
+msgstr ""
+
+#. translators: %s: return invoice number
+#: includes/admin.php:50
+#, php-format
+msgid "return NF %s"
+msgstr ""
+
+#: includes/admin.php:51
+msgid "return invoice not issued · see"
+msgstr ""
+
+#: includes/admin.php:52
+msgid "return invoice being issued"
+msgstr ""
+
+#: includes/admin.php:55
+msgid "Generate return invoice"
+msgstr ""
+
+#: includes/admin.php:55
+msgid "For goods that came back after the 24 hours in which the invoice can be cancelled. Total or partial."
+msgstr ""
+
+#: includes/admin.php:67
+msgid "Integration off."
+msgstr ""
+
+#: includes/admin.php:67
+msgid "Set up"
+msgstr ""
+
+#: includes/admin.php:80
+#: includes/clientes.php:76
+#: includes/configurar.php:89
+#: includes/devolucao.php:102
+#: includes/devolucao.php:129
+#: includes/produtos.php:561
+#: includes/produtos.php:760
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/admin.php:84
+msgid "This order belongs to another environment or was imported from another system, so it is not sent to this Omie company."
+msgstr ""
+
+#: includes/admin.php:95
+msgid "Could not query Omie now:"
+msgstr ""
+
+#. translators: %s: Omie order number
+#: includes/admin.php:100
+#, php-format
+msgid "Data refreshed from Omie: order no. %s"
+msgstr ""
+
+#. translators: %s: stage
+#: includes/admin.php:102
+#, php-format
+msgid "stage %s"
+msgstr ""
+
+#. translators: %s: invoice number
+#: includes/admin.php:104
+#, php-format
+msgid "invoice %s."
+msgstr ""
+
+#: includes/admin.php:104
+msgid "no invoice yet."
+msgstr ""
+
+#. translators: %s: Omie order number
+#: includes/admin.php:107
+#, php-format
+msgid "Order sent to Omie (order no. %s)."
+msgstr ""
+
+#. translators: %s: store order statuses
+#: includes/admin.php:109
+#, php-format
+msgid "The order has not gone to Omie yet: only orders with status %s are sent (WooCommerce → Settings → Integration → Omie)."
+msgstr ""
+
+#: includes/admin.php:196
+msgid "Bank accounts"
+msgstr ""
+
+#: includes/admin.php:196
+msgid "Revenue categories"
+msgstr ""
+
+#: includes/admin.php:196
+msgid "Tax scenarios"
+msgstr ""
+
+#: includes/admin.php:196
+msgid "Invoicing stages"
+msgstr ""
+
+#: includes/admin.php:196
+msgid "Stock locations"
+msgstr ""
+
+#: includes/admin.php:196
+msgid "Sellers"
+msgstr ""
+
+#: includes/admin.php:196
+msgid "IBS/CBS tax situation codes (CST)"
+msgstr ""
+
+#: includes/admin.php:203
+#: includes/class-aeeso-integracao.php:190
+#: includes/produtos.php:614
+msgid "Overview"
+msgstr ""
+
+#: includes/admin.php:203
+#: includes/class-aeeso-integracao.php:190
+msgid "Sync products"
+msgstr ""
+
+#. translators: 1: steps done, 2: total steps
+#: includes/admin.php:206
+#, php-format
+msgid "Setup incomplete: %1$d of %2$d steps done."
+msgstr ""
+
+#. translators: %s: next step
+#: includes/admin.php:207
+#, php-format
+msgid "Next: %s."
+msgstr ""
+
+#: includes/admin.php:208
+msgid "Continue setup"
+msgstr ""
+
+#: includes/admin.php:212
+msgid "Omie stopped sending notices to the store."
+msgstr ""
+
+#. translators: %s: date
+#: includes/admin.php:213
+#, php-format
+msgid "An order was sent on %s and no notice came back. Check the webhook address in Omie Developer → your app → Webhook and use \"Send test\" there."
+msgstr ""
+
+#: includes/admin.php:214
+msgid "Copy webhook address"
+msgstr ""
+
+#: includes/admin.php:219
+#: includes/class-aeeso-integracao.php:76
+msgid "Integration"
+msgstr ""
+
+#: includes/admin.php:219
+msgid "On"
+msgstr ""
+
+#: includes/admin.php:219
+msgid "Off"
+msgstr ""
+
+#. translators: %d: orders in 30 days
+#: includes/admin.php:221
+msgid "Orders sent · 7 days"
+msgstr ""
+
+#. translators: %d: number of orders
+#: includes/admin.php:221
+#, php-format
+msgid "%d in 30 days"
+msgstr ""
+
+#. translators: %d: number of orders
+#: includes/admin.php:222
+msgid "Invoices issued · 30 days"
+msgstr ""
+
+#: includes/admin.php:222
+msgid "NF-e back on the order"
+msgstr ""
+
+#: includes/admin.php:223
+#: includes/admin.php:239
+msgid "Orders with errors"
+msgstr ""
+
+#: includes/admin.php:223
+msgid "temporary failures are retried automatically"
+msgstr ""
+
+#. translators: %s: store statuses
+#: includes/admin.php:225
+msgid "Waiting to be sent"
+msgstr ""
+
+#. translators: %s: list of order statuses
+#: includes/admin.php:225
+#, php-format
+msgid "paid (%s), last 30 days"
+msgstr ""
+
+#. translators: %s: list of order statuses
+#: includes/admin.php:226
+msgid "Invoiced, no invoice yet"
+msgstr ""
+
+#: includes/admin.php:226
+msgid "the store checks Omie automatically"
+msgstr ""
+
+#. translators: %d: products without NCM
+#: includes/admin.php:228
+msgid "Linked products"
+msgstr ""
+
+#. translators: %d: number of products
+#: includes/admin.php:228
+#, php-format
+msgid "%d published without NCM"
+msgstr ""
+
+#. translators: %d: number of products
+#: includes/admin.php:228
+msgid "all published have NCM"
+msgstr ""
+
+#. translators: %d: notices in 24 hours
+#: includes/admin.php:230
+msgid "Last notice from Omie"
+msgstr ""
+
+#. translators: %d: number of notices
+#: includes/admin.php:230
+#, php-format
+msgid "%d notices in 24 h"
+msgstr ""
+
+#. translators: %d: errors in 24 hours
+#: includes/admin.php:232
+msgid "Queue"
+msgstr ""
+
+#. translators: %d: number of errors
+#: includes/admin.php:232
+#, php-format
+msgid "%d call errors in 24 h"
+msgstr ""
+
+#. translators: %d: number of errors
+#: includes/admin.php:233
+msgid "Daily limit"
+msgstr ""
+
+#: includes/admin.php:233
+msgid "Reached today"
+msgstr ""
+
+#: includes/admin.php:233
+msgid "Omie releases it at midnight; sending resumes automatically"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/admin.php:235
+msgid "Paused for usage limit"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/admin.php:235
+#, php-format
+msgid "%d min"
+msgstr ""
+
+#. translators: %d: minutes
+#: includes/admin.php:235
+msgid "sending resumes automatically"
+msgstr ""
+
+#: includes/admin.php:240
+msgid "No orders with errors."
+msgstr ""
+
+#: includes/admin.php:241
+#: includes/clientes.php:60
+msgid "Order"
+msgstr ""
+
+#: includes/admin.php:241
+#: includes/clientes.php:60
+msgid "Date"
+msgstr ""
+
+#: includes/admin.php:241
+msgid "Step"
+msgstr ""
+
+#: includes/admin.php:241
+msgid "Attempts"
+msgstr ""
+
+#: includes/admin.php:242
+#: includes/fila.php:51
+msgid "send"
+msgstr ""
+
+#: includes/admin.php:242
+#: includes/fila.php:51
+msgid "invoice"
+msgstr ""
+
+#: includes/admin.php:242
+#: includes/fila.php:51
+msgid "cancel"
+msgstr ""
+
+#: includes/admin.php:255
+msgid "Last calls"
+msgstr ""
+
+#: includes/admin.php:256
+msgid "All"
+msgstr ""
+
+#: includes/admin.php:256
+msgid "Errors only"
+msgstr ""
+
+#: includes/admin.php:257
+msgid "When"
+msgstr ""
+
+#: includes/admin.php:257
+msgid "Call"
+msgstr ""
+
+#: includes/admin.php:257
+msgid "Ref."
+msgstr ""
+
+#: includes/admin.php:257
+msgid "Result"
+msgstr ""
+
+#: includes/admin.php:258
+msgid "No calls yet."
+msgstr ""
+
+#: includes/admin.php:263
+#: includes/clientes.php:64
+msgid "test"
+msgstr ""
+
+#: includes/admin.php:268
+msgid "Codes in Omie"
+msgstr ""
+
+#. translators: %s: date
+#: includes/admin.php:268
+#, php-format
+msgid "updated on %s"
+msgstr ""
+
+#: includes/admin.php:294
+msgid "Please wait…"
+msgstr ""
+
+#: includes/admin.php:294
+#: includes/produtos.php:629
+msgid "running"
+msgstr ""
+
+#: includes/admin.php:295
+#: includes/produtos.php:629
+msgid "finished"
+msgstr ""
+
+#: includes/admin.php:295
+#: includes/produtos.php:629
+msgid "stopped with error"
+msgstr ""
+
+#: includes/admin.php:296
+msgid "Cancel"
+msgstr ""
+
+#: includes/admin.php:296
+msgid "Continue"
+msgstr ""
+
+#: includes/admin.php:296
+msgid "Confirm"
+msgstr ""
+
+#: includes/admin.php:299
+msgid "This NCM does not exist in the NCM table. Omie refuses the invoice with it."
+msgstr ""
+
+#: includes/admin.php:300
+msgid "search NCM by description"
+msgstr ""
+
+#: includes/admin.php:300
+msgid "e.g. chocolate, sugar, t-shirt"
+msgstr ""
+
+#: includes/admin.php:301
+msgid "Nothing found."
+msgstr ""
+
+#: includes/cadastros.php:68
+msgid "Kit (Omie)"
+msgstr ""
+
+#: includes/cadastros.php:78
+msgid "Kit in Omie"
+msgstr ""
+
+#: includes/cadastros.php:79
+msgid "This product goes to Omie as a kit (type KT): when it is invoiced, Omie takes the stock of each item below. Leave unticked if in Omie the kit is a normal product with its own stock."
+msgstr ""
+
+#: includes/cadastros.php:80
+msgid "Kit items"
+msgstr ""
+
+#: includes/cadastros.php:80
+#: includes/produtos.php:665
+#: includes/produtos.php:674
+#: includes/produtos.php:682
+msgid "Product"
+msgstr ""
+
+#: includes/cadastros.php:80
+msgid "Quantity"
+msgstr ""
+
+#: includes/cadastros.php:83
+msgid "Search for a product…"
+msgstr ""
+
+#: includes/cadastros.php:86
+#: includes/class-aeeso-integracao.php:303
+msgid "Remove"
+msgstr ""
+
+#: includes/cadastros.php:89
+msgid "Add item"
+msgstr ""
+
+#: includes/cadastros.php:90
+msgid "Items without NCM block the kit from going to Omie. Variations count as their own products when \"Send variations as separate products\" is on."
+msgstr ""
+
+#: includes/cadastros.php:104
+msgid "Omie: a kit needs at least one item."
+msgstr ""
+
+#: includes/cadastros.php:114
+msgid "Seller in Omie"
+msgstr ""
+
+#: includes/cadastros.php:115
+msgid "— default seller —"
+msgstr ""
+
+#: includes/cadastros.php:116
+msgid "Orders that use this coupon go to Omie with this seller (for commission reports). Useful for representative coupons."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:14
+msgid "Sends customers, products and paid orders to Omie and brings back the invoice (NF-e), order stage and stock."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:25
+msgid "— choose —"
+msgstr ""
+
+#. translators: %s: code
+#: includes/class-aeeso-integracao.php:28
+#, php-format
+msgid "%s · not found in Omie (check it)"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:31
+msgid "Test the connection to choose from the Omie list instead of typing the code."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:38
+#: includes/class-aeeso-integracao.php:298
+msgid "Defined in wp-config"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:39
+#: includes/class-aeeso-integracao.php:300
+msgid "Defined in wp-config.php (it takes precedence over this field)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:47
+msgid "Order origin"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:48
+msgid "How the store orders appear in Omie. \"WOO · Woocommerce\" separates the online store in the Omie sales reports."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:55
+msgid "Other locations"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:61
+msgid "Shipping methods of this store:"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:68
+msgid "Omie Developer → \"Aplicativos\" → click the app → App Key. Or \"Meus Aplicativos\" → gear of the app → \"Resumo do App\" → \"Chave de Integração (API)\"."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:69
+msgid "Same place as the App Key; click \"Exibir\" to see it. Stored encrypted: this page shows only the last 4 characters and it is never written to the log. You can also define it in wp-config.php (AEESO_APP_SECRET, or AEESO_APP_SECRET_TEST for the test app)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:76
+msgid "Integration on"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:77
+msgid "When on, paid orders are sent to Omie in the background (never during checkout). Switching off stops new sends; nothing is deleted."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:78
+msgid "Environment"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:79
+msgid "Test (Omie test app, invoices without fiscal value)"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:79
+msgid "Production (real company, real invoices)"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:80
+msgid "Omie has no separate sandbox: the test environment is a free test app, with demo data and invoices without fiscal value, valid for 7 days (Omie support can extend it). Each environment has its own keys and its own codes (accounts, category, stages), because they are different companies in Omie. Orders sent in one environment are not invoiced or cancelled by the other."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:82
+msgid "Test app keys"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:83
+msgid "Create a test app in Omie: \"Meus Aplicativos\" → \"+ Novo Aplicativo\" (or \"Novo teste grátis\"). Only Omie administrators can create apps and see the keys."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:86
+msgid "Production app keys"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:87
+msgid "The app of your real company in Omie. Fill in when the tests are fine and switch \"Environment\" to Production."
+msgstr ""
+
+#. translators: %s: environment (Test/Production)
+#: includes/class-aeeso-integracao.php:92
+#, php-format
+msgid "Finance · %s"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:93
+msgid "Codes of the company of the current environment. The names are the same you see in Omie under Finanças → Contas Correntes."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:94
+msgid "Default bank account"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:94
+msgid "Required. Where Omie records the store sales when there is no specific account below."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:95
+msgid "Account · card"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:95
+msgid "Sales paid by card (e.g. the account of your card acquirer). Empty = default account."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:95
+#: includes/class-aeeso-integracao.php:96
+#: includes/class-aeeso-integracao.php:97
+#: includes/class-aeeso-integracao.php:98
+msgid "Default account"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:96
+msgid "Account · Pix"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:96
+msgid "Sales paid by Pix. Empty = default account."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:97
+msgid "Account · boleto and payment terms"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:97
+msgid "Sales by boleto and orders on payment terms. Empty = default account."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:98
+msgid "Account · bank transfer"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:98
+msgid "Sales by bank transfer. Empty = default account."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:99
+msgid "Revenue category"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:99
+msgid "Category of the sales in Omie finance (revenue categories; your accountant usually defines them). Format like 1.01.01."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:100
+msgid "Receipts"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:100
+msgid "Settle in Omie what was paid in the store"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:101
+msgid "When the invoice is issued, Omie creates the account receivable. With this on, what was already paid in the store (card, Pix, boleto, paid installment) is settled there automatically, and a settlement undone in the store is cancelled there."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:102
+msgid "Card details in the receipt"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:102
+msgid "Send NSU, brand and authorization of the payment with the receipt"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:103
+msgid "Optional, for the card reconciliation with the acquirer statement. Works with any payment plugin that records these data in the order (and with the official Pagar.me plugin). What is not available is simply left out. Needs \"Receipts\" on."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:104
+msgid "Payment fees"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:104
+msgid "Record the fee of each payment as an expense in Omie"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:105
+msgid "Optional. When the invoice is issued, the fee goes to the bank account of the payment method as an expense, once per order. Uses the real fee when the payment plugin informs it; otherwise the rate set below for that payment method."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:106
+msgid "Expense category of fees"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:106
+msgid "E.g. \"Tarifas bancárias\" or \"Taxas de cartão\" (expense categories, 2.x)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:107
+msgid "Rate per payment method"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:108
+msgid "Used only when the payment plugin does not inform the real fee. Percentage over the order total plus a fixed amount (e.g. card 3.99% + R$ 0.00; boleto 0% + R$ 3.49). Leave empty for methods without fee."
+msgstr ""
+
+#. translators: %s: environment (Test/Production)
+#: includes/class-aeeso-integracao.php:111
+#, php-format
+msgid "Order flow · %s"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:112
+msgid "Two different things: the status is the one of the order in WooCommerce (Processing, Completed...); the stage is where the sales order sits inside Omie (10 Pedido de Venda, 50 Faturar, 60 Faturado, 70 Entrega). Here you choose which store status moves the order to which Omie stage."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:113
+msgid "Send to Omie when the store status is"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:114
+msgid "Usually Processing (paid) and Completed. Include another status only if the order is already confirmed at that point (e.g. a custom status for approved orders on payment terms)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:115
+msgid "Omie stage · paid order"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:115
+msgid "Where paid orders enter in Omie. Usually 50 (Faturar), so the invoice can be issued."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:116
+msgid "Omie stage · unpaid order (payment terms)"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:116
+msgid "Where orders sent but not paid yet enter (payment terms), for approval, without automatic invoicing. Usually 10 (Pedido de Venda)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:117
+msgid "Invoicing"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:117
+msgid "Invoice paid orders automatically"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:118
+msgid "Omie issues the NF-e as soon as the paid order arrives. Off = the order waits in the paid stage for your team to invoice in Omie."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:119
+msgid "Move to the delivery stage when the store status is"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:119
+msgid "Never"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:120
+msgid "Usually Completed. It only moves after the invoice is authorized."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:121
+msgid "Omie stage · delivered"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:121
+msgid "Usually 70 (Entrega)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:122
+msgid "Cancel in Omie when the store status is"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:123
+msgid "Usually Cancelled and Refunded. Order already invoiced: the invoice is cancelled in Omie; not invoiced yet: the order is deleted in Omie. Leave empty to never cancel automatically."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:125
+msgid "Order in Omie"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:127
+msgid "Default seller"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:127
+msgid "Seller of the store orders in Omie (commission and sales reports by seller). A coupon can have its own seller: in the coupon, field \"Seller in Omie\"."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:127
+msgid "No seller"
+msgstr ""
+
+#. translators: %s: environment (Test/Production)
+#: includes/class-aeeso-integracao.php:130
+#, php-format
+msgid "Invoice · %s"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:131
+msgid "Tax scenario · consumer"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:131
+msgid "Omie calculates the invoice taxes by the tax scenario. Used for orders from individuals (CPF)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:131
+#: includes/class-aeeso-integracao.php:132
+msgid "Omie default scenario"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:132
+msgid "Tax scenario · company"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:132
+msgid "Used for orders from companies (CNPJ)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:133
+msgid "CFOP · same state"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:134
+msgid "Optional. Sent in each item when the customer is in the same state as the company. Empty = Omie uses the CFOP of the product or tax scenario. Ask your accountant (e.g. 5.102 resale, 5.101 own production)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:135
+msgid "CFOP · other state (taxpayer)"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:136
+msgid "Optional. Customer in another state with state registration (company that pays ICMS)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:137
+msgid "CFOP · other state (consumer)"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:138
+msgid "Optional. Customer in another state without state registration (individual or exempt company). Empty = same as above."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:139
+msgid "Invoice e-mail"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:139
+msgid "Omie e-mails the invoice to the customer"
+msgstr ""
+
+#. translators: %s: link to the WooCommerce e-mail settings
+#: includes/class-aeeso-integracao.php:142
+#, php-format
+msgid "The store already sends the e-mail \"Invoice (NF-e) of the order\" with the DANFE and XML, in the store layout (%s). Turn this on only if you prefer the Omie e-mail; with both on, the customer receives it twice."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:143
+msgid "WooCommerce → E-mails"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:145
+#: includes/class-aeeso-integracao.php:146
+#: includes/produtos.php:642
+#: includes/travas.php:13
+msgid "Stock"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:146
+msgid "Bring stock from Omie to the store"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:147
+msgid "Omie becomes the stock source: the store shows physical stock minus what is committed and minus store orders not yet sent. Updated by webhook and checked every 6 hours."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:148
+msgid "Stock location"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:148
+msgid "Only if your company uses more than one stock location in Omie."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:148
+msgid "Omie default location"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:150
+msgid "Products"
+msgstr ""
+
+#. translators: %s: link to the sync screen
+#: includes/class-aeeso-integracao.php:153
+#, php-format
+msgid "To bring products from Omie (as drafts) or send the store products to Omie, use %s. It analyzes first and shows everything before changing anything."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:154
+msgid "Products → Sync with Omie"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:155
+msgid "Variations"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:155
+msgid "Send variations as separate products"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:156
+msgid "Each variation (size, color, flavor) becomes its own product in Omie, with its SKU: stock and invoice by variation. Off = variations are added up in the main product."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:157
+#: includes/produto.php:38
+msgid "NCM"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:157
+msgid "Check the NCM in the Omie NCM table"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:158
+msgid "The product screen shows the NCM description (or that it does not exist) and lets you search by description. An order with an NCM that does not exist waits, instead of being refused by Omie."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:159
+msgid "Product changes"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:159
+msgid "Send to Omie when a published product is saved"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:160
+msgid "Keeps name, price, NCM, weights and dimensions up to date in Omie. Off = products go to Omie only with the orders or by \"Send to Omie\". Products without NCM are not sent."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:162
+msgid "Fields that come from Omie"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:163
+msgid "Optional. In products linked to Omie, these fields become read-only in the store (product screen, quick edit, bulk edit and CSV import) with the note \"change it in Omie\". They are updated from Omie by the product notice (webhook) and by an hourly check of the products changed in Omie. Stock is only locked with \"Bring stock from Omie\" on. Products not linked stay editable."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:165
+msgid "Alerts and diagnostics"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:166
+msgid "Alert e-mails"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:167
+msgid "Optional. Who receives an e-mail when an order stops because of something to fix in Omie (e.g. product CFOP, NCM, registration). Once per order and per error. Separate with commas."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:168
+msgid "Detailed log"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:168
+msgid "Record every call and response (without keys) in WooCommerce → Status → Logs"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:169
+msgid "For analysis with support. Turn off afterwards: it writes a lot."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:170
+msgid "When the plugin is deleted"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:172
+msgid "Keep everything (installing again brings it all back)"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:173
+msgid "Delete settings, keys and log; keep the Omie data in orders and products"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:174
+msgid "Delete everything, including the Omie data saved in orders, products and customers"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:176
+msgid "Applies only when the plugin is deleted in Plugins. Deactivating never deletes anything. The invoices and orders in Omie are not affected."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:178
+msgid "Shipping"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:179
+msgid "Carrier per shipping method"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:181
+msgid "One per line: method-id=Omie code of the carrier record. Use id:instance for a specific zone. Without a line, the invoice goes without carrier."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:182
+msgid "Store own delivery"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:184
+msgid "One method id per line (e.g. your courier). The invoice goes as own transport of the sender, without carrier. Local pickup is detected automatically."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:193
+msgid "Status, orders with errors and log: WooCommerce → Omie"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:209
+msgid "use digits only."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:211
+msgid "a stage has 2 digits (e.g. 10, 50, 70)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:212
+msgid "use an expense category (2.x), e.g. 2.01.03."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:213
+msgid "use the Omie format, e.g. 1.01.01."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:216
+msgid "CFOP has 4 digits (e.g. 5.102)."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:220
+msgid "invalid e-mail."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:225
+msgid "the App Key has digits only."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:235
+msgid "No active payment method."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:237
+msgid "Payment method"
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:257
+msgid "rate between 0 and 30% and fixed amount between R$ 0 and R$ 1,000."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:270
+msgid "invalid status."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:276
+msgid "choose at least one status."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:302
+msgid "Saved. To change it, paste the new one over it."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:305
+msgid "The saved App Secret cannot be read: the WordPress security keys (salts) or AEESO_KEY changed. Paste it again; until then this environment is treated as not configured."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:320
+msgid "invalid format (letters and digits, as shown in Omie Developer)."
+msgstr ""
+
+#. translators: %d: line number
+#: includes/class-aeeso-integracao.php:333
+#, php-format
+msgid "line %d is not in the format method-id=code (digits only in the code)."
+msgstr ""
+
+#. translators: %d: line number
+#: includes/class-aeeso-integracao.php:335
+#, php-format
+msgid "line %d: use only the method id (letters, digits, - _ : .)."
+msgstr ""
+
+#. translators: %s: environment
+#: includes/class-aeeso-integracao.php:350
+#, php-format
+msgid "Omie app changed (%s): product, family and customer links of this environment were reset. Orders sent with the previous app keep their data and are not invoiced or cancelled by the new one."
+msgstr ""
+
+#: includes/class-aeeso-integracao.php:360
+msgid "default bank account"
+msgstr ""
+
+#. translators: 1: environment, 2: missing fields
+#: includes/class-aeeso-integracao.php:362
+#, php-format
+msgid "Omie is on (%1$s), but missing: %2$s. Orders are not sent until these are filled in."
+msgstr ""
+
+#: includes/clientes.php:41
+msgid "Registered in Omie"
+msgstr ""
+
+#. translators: 1: Omie customer code, 2: environment
+#: includes/clientes.php:42
+#, php-format
+msgid "code %1$s · %2$s"
+msgstr ""
+
+#: includes/clientes.php:44
+#: includes/clientes.php:100
+msgid "Not in Omie yet"
+msgstr ""
+
+#: includes/clientes.php:45
+msgid "goes with the first order sent, or send now."
+msgstr ""
+
+#: includes/clientes.php:48
+#: includes/configurar.php:218
+msgid "Copied"
+msgstr ""
+
+#: includes/clientes.php:48
+msgid "copy"
+msgstr ""
+
+#: includes/clientes.php:52
+msgid "Send registration to Omie now"
+msgstr ""
+
+#: includes/clientes.php:53
+msgid "See data and finance in Omie"
+msgstr ""
+
+#: includes/clientes.php:56
+#: includes/clientes.php:78
+msgid "This customer has no CPF/CNPJ yet: Omie needs the document to register the customer and issue the invoice."
+msgstr ""
+
+#: includes/clientes.php:59
+msgid "Orders sent to Omie"
+msgstr ""
+
+#: includes/clientes.php:60
+msgid "Omie order"
+msgstr ""
+
+#: includes/clientes.php:60
+msgid "Stage"
+msgstr ""
+
+#: includes/clientes.php:60
+#: includes/nf.php:131
+#: includes/nf.php:148
+msgid "Invoice"
+msgstr ""
+
+#. translators: %s: Omie customer code
+#: includes/clientes.php:86
+#, php-format
+msgid "Customer registration sent to Omie (code %s)."
+msgstr ""
+
+#: includes/clientes.php:87
+#: includes/produto.php:79
+#: includes/produtos.php:767
+msgid "Omie:"
+msgstr ""
+
+#: includes/clientes.php:116
+#: includes/produtos.php:213
+msgid "Name"
+msgstr ""
+
+#: includes/clientes.php:117
+msgid "Trade name"
+msgstr ""
+
+#: includes/clientes.php:119
+msgid "State registration"
+msgstr ""
+
+#: includes/clientes.php:120
+msgid "City"
+msgstr ""
+
+#: includes/clientes.php:121
+msgid "E-mail"
+msgstr ""
+
+#: includes/clientes.php:122
+msgid "Phone"
+msgstr ""
+
+#: includes/clientes.php:123
+msgid "Tags"
+msgstr ""
+
+#: includes/clientes.php:124
+msgid "Last change in Omie"
+msgstr ""
+
+#: includes/clientes.php:126
+msgid "Blocked in Omie"
+msgstr ""
+
+#: includes/clientes.php:126
+#: includes/produtos.php:682
+msgid "Inactive in Omie"
+msgstr ""
+
+#. translators: 1: number of open items, 2: amount
+#: includes/clientes.php:129
+#, php-format
+msgid "%1$d open item · %2$s"
+msgid_plural "%1$d open items · %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of overdue items, 2: amount
+#: includes/clientes.php:131
+#, php-format
+msgid "%1$d overdue · %2$s"
+msgid_plural "%1$d overdue · %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/clientes.php:137
+msgid "In Omie"
+msgstr ""
+
+#: includes/clientes.php:137
+msgid "Accounts receivable in Omie"
+msgstr ""
+
+#: includes/clientes.php:137
+msgid "read at"
+msgstr ""
+
+#: includes/configurar.php:21
+msgid "Fill in App Key and App Secret first."
+msgstr ""
+
+#. translators: %d: seconds
+#: includes/configurar.php:32
+#: includes/funcoes.php:262
+#, php-format
+msgid "Omie blocks the same query repeated within 1 minute. Wait %d seconds and test again."
+msgstr ""
+
+#: includes/configurar.php:43
+#: includes/configurar.php:53
+msgid "default"
+msgstr ""
+
+#: includes/configurar.php:75
+msgid "company data (complete the company registration in the app)"
+msgstr ""
+
+#: includes/configurar.php:76
+msgid "bank accounts (Finanças → Contas Correntes)"
+msgstr ""
+
+#: includes/configurar.php:77
+msgid "revenue categories"
+msgstr ""
+
+#: includes/configurar.php:78
+msgid "invoicing stages"
+msgstr ""
+
+#. translators: %s: missing lists, e.g. bank accounts
+#: includes/configurar.php:81
+#, php-format
+msgid "The keys work, but this Omie company has no %s yet. Register them in Omie (or use a \"Novo teste grátis\" app, which comes with demo data) and test again."
+msgstr ""
+
+#. translators: %1$s: company name, %2$s: optional details
+#: includes/configurar.php:93
+#, php-format
+msgid "Connected to Omie (%1$s)%2$s. The lists below were updated: choose the bank account, category and stages."
+msgstr ""
+
+#. translators: %s: error message
+#: includes/configurar.php:95
+#, php-format
+msgid "Could not connect to Omie: %s"
+msgstr ""
+
+#: includes/configurar.php:123
+msgid "Showing published products without a valid NCM. Orders with these products wait until the NCM is filled in; after saving, they are sent automatically."
+msgstr ""
+
+#: includes/configurar.php:124
+msgid "Show all products"
+msgstr ""
+
+#: includes/configurar.php:136
+msgid "Create the app in Omie"
+msgstr ""
+
+#: includes/configurar.php:138
+msgid "In Omie, open \"Meus Aplicativos\" and click \"+ Novo Aplicativo\" (or \"Novo teste grátis\"). The test app comes with demo data, its invoices have no fiscal value and it expires after 7 days (Omie support can extend it). Only Omie administrators can create apps and see the keys."
+msgstr ""
+
+#: includes/configurar.php:139
+msgid "Use the app of your real company in Omie (\"Meus Aplicativos\"). Only Omie administrators can see the keys. Invoices issued here are real."
+msgstr ""
+
+#: includes/configurar.php:141
+msgid "Open \"Meus Aplicativos\""
+msgstr ""
+
+#: includes/configurar.php:142
+msgid "Paste App Key and App Secret"
+msgstr ""
+
+#: includes/configurar.php:143
+msgid "In the Omie Developer area, click \"Aplicativos\" and then on your app: App Key and App Secret appear there. Another way: \"Meus Aplicativos\" → gear of the app → \"Resumo do App\" → \"Chave de Integração (API)\" → \"Exibir\"."
+msgstr ""
+
+#: includes/configurar.php:145
+#: includes/configurar.php:162
+msgid "Open Omie Developer"
+msgstr ""
+
+#: includes/configurar.php:146
+msgid "Test the connection"
+msgstr ""
+
+#. translators: %1$s: company name, %2$s: date and time
+#: includes/configurar.php:149
+#, php-format
+msgid "Connected%1$s on %2$s. Bank accounts, categories, tax scenarios, stages and stock locations were loaded from Omie for the fields below."
+msgstr ""
+
+#. translators: %1$s: company name, %2$s: date and time
+#: includes/configurar.php:150
+msgid "Save the keys and click the button: the plugin checks the keys and brings the Omie lists so you choose instead of typing codes."
+msgstr ""
+
+#: includes/configurar.php:152
+msgid "Test connection"
+msgstr ""
+
+#: includes/configurar.php:153
+msgid "Choose bank account, category and stages"
+msgstr ""
+
+#: includes/configurar.php:154
+msgid "Below, in \"Finance\" and \"Order flow\" (which store status sends the order and to which Omie stage). The bank account is required: it is where Omie records the sales."
+msgstr ""
+
+#: includes/configurar.php:156
+msgid "Register the webhook in Omie"
+msgstr ""
+
+#. translators: %s: date and topic of the last notice
+#: includes/configurar.php:159
+#, php-format
+msgid "Receiving notices from Omie. Last one: %s."
+msgstr ""
+
+#. translators: %s: date and topic of the last notice
+#: includes/configurar.php:160
+msgid "Omie has no API to register webhooks, so this step is done in Omie: Developer → \"Aplicativos\" → your app → \"Adicionar novo webhook\". Paste the URL below, enable all VendaProduto events (included, changed, stage changed, invoiced, cancelled, deleted) and Produto events (changed, stock movement) and click \"Salvar\". Omie sends a test notice when saving: this step turns green when it arrives."
+msgstr ""
+
+#: includes/configurar.php:164
+msgid "Sync the products"
+msgstr ""
+
+#. translators: %1$d: products only in Omie, %2$d: only in the store, %3$d: in both but not linked
+#: includes/configurar.php:167
+#, php-format
+msgid "Last analysis: %1$d only in Omie, %2$d only in the store, %3$d in both but not linked."
+msgstr ""
+
+#. translators: %1$d: products only in Omie, %2$d: only in the store, %3$d: in both but not linked
+#: includes/configurar.php:168
+msgid "Optional, but recommended if Omie already has products: analyze to link the existing ones (avoids duplicates in Omie), bring the ones that exist only in Omie as drafts and send the ones that exist only in the store."
+msgstr ""
+
+#: includes/configurar.php:169
+#: includes/produtos.php:556
+#: includes/produtos.php:614
+#: includes/produtos.php:696
+msgid "Sync with Omie"
+msgstr ""
+
+#: includes/configurar.php:171
+msgid "Tax reform (IBS and CBS)"
+msgstr ""
+
+#: includes/configurar.php:172
+msgid "IBS and CBS are not sent by the store: Omie calculates them by the tax scenario of the order. Check with your accountant that the scenarios used here have the IBS/CBS classification filled in Omie (Tax scenarios → IBS/CBS). The order shows the IBS and CBS calculated by Omie."
+msgstr ""
+
+#: includes/configurar.php:173
+msgid "No scenario chosen yet: orders use the Omie default scenario."
+msgstr ""
+
+#: includes/configurar.php:176
+msgid "Fill in the NCM of the products"
+msgstr ""
+
+#. translators: %d: number of products
+#: includes/configurar.php:178
+#, php-format
+msgid "%d published product has no NCM. Without NCM Omie does not issue the invoice: orders with it wait and are sent as soon as the NCM is saved."
+msgid_plural "%d published products have no NCM. Without NCM Omie does not issue the invoice: orders with them wait and are sent as soon as the NCM is saved."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of products
+#: includes/configurar.php:179
+msgid "All published products have an NCM."
+msgstr ""
+
+#: includes/configurar.php:180
+msgid "See products without NCM"
+msgstr ""
+
+#: includes/configurar.php:182
+msgid "Switch the integration on"
+msgstr ""
+
+#: includes/configurar.php:184
+msgid "On. Paid orders go to Omie in the background; follow them in WooCommerce → Omie."
+msgstr ""
+
+#: includes/configurar.php:185
+msgid "Tick \"Integration on\" below and save. Orders paid from then on go to Omie; older paid orders from the last 30 days are picked up by the hourly sweep."
+msgstr ""
+
+#: includes/configurar.php:187
+msgid "When the tests are fine, switch to production"
+msgstr ""
+
+#: includes/configurar.php:188
+msgid "Change \"Environment\" to Production, paste the keys of the real company app, test the connection again and choose the accounts and stages of the real company (codes differ between companies). Register the webhook in the production app too."
+msgstr ""
+
+#. translators: %s: Test or Production
+#: includes/configurar.php:206
+#, php-format
+msgid "Environment: %s"
+msgstr ""
+
+#: includes/configurar.php:209
+msgid "Setup complete"
+msgstr ""
+
+#. translators: %1$d: steps done, %2$d: total steps
+#: includes/configurar.php:211
+#, php-format
+msgid "Setup · %1$d of %2$d steps done"
+msgstr ""
+
+#. translators: %1$d: steps done, %2$d: total steps
+#: includes/configurar.php:212
+msgid "see steps"
+msgstr ""
+
+#: includes/configurar.php:216
+msgid "optional"
+msgstr ""
+
+#: includes/configurar.php:217
+msgid "done"
+msgstr ""
+
+#: includes/configurar.php:218
+msgid "Copy URL"
+msgstr ""
+
+#. translators: %s: order number in the store
+#: includes/dados.php:317
+#, php-format
+msgid "Store order #%s"
+msgstr ""
+
+#: includes/dados.php:318
+msgid "Shipping:"
+msgstr ""
+
+#: includes/dados.php:318
+msgid "Note:"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/devolucao.php:39
+#, php-format
+msgid "Product \"%s\" is not linked to Omie."
+msgstr ""
+
+#: includes/devolucao.php:43
+msgid "Choose at least one item and quantity to return."
+msgstr ""
+
+#. translators: %s: Omie return ID
+#: includes/devolucao.php:56
+#, php-format
+msgid "Omie: return registered (ID %s). Issuing the return invoice."
+msgstr ""
+
+#. translators: %s: error
+#: includes/devolucao.php:77
+#, php-format
+msgid "Omie: the return invoice was not issued (%s). The return is registered; use \"Issue return invoice\" again after fixing it."
+msgstr ""
+
+#. translators: %s: invoice number
+#: includes/devolucao.php:84
+#, php-format
+msgid "Omie: return invoice NF-e %s issued."
+msgstr ""
+
+#: includes/devolucao.php:84
+msgid "Omie: return invoice requested; the number shows up when it is authorized."
+msgstr ""
+
+#: includes/devolucao.php:106
+#: includes/devolucao.php:114
+msgid "The return invoice is not available yet. Try again in a few minutes."
+msgstr ""
+
+#: includes/devolucao.php:131
+msgid "Order not found."
+msgstr ""
+
+#: includes/devolucao.php:139
+msgid "Return registered in Omie and invoice requested. The DANFE and XML show up in the order as soon as the SEFAZ authorizes it."
+msgstr ""
+
+#: includes/devolucao.php:146
+msgid "Return invoice"
+msgstr ""
+
+#: includes/devolucao.php:146
+msgid "Back to the order"
+msgstr ""
+
+#. translators: 1: order number, 2: invoice number
+#: includes/devolucao.php:148
+#, php-format
+msgid "Order #%1$s · NF-e %2$s. Use this when goods come back after the 24 hours in which the invoice can still be cancelled. Choose what came back: the return invoice is issued for those items only (partial return is fine)."
+msgstr ""
+
+#. translators: 1: return ID, 2: error
+#: includes/devolucao.php:152
+#, php-format
+msgid "Return %1$s is registered but its invoice was not issued: %2$s"
+msgstr ""
+
+#: includes/devolucao.php:155
+#: includes/devolucao.php:171
+#: includes/devolucao.php:172
+msgid "Issue return invoice"
+msgstr ""
+
+#: includes/devolucao.php:157
+msgid "Everything in this order was already returned."
+msgstr ""
+
+#: includes/devolucao.php:162
+msgid "Item"
+msgstr ""
+
+#: includes/devolucao.php:162
+msgid "Sold"
+msgstr ""
+
+#: includes/devolucao.php:162
+msgid "Can be returned"
+msgstr ""
+
+#: includes/devolucao.php:162
+msgid "Returning now"
+msgstr ""
+
+#: includes/devolucao.php:168
+msgid "Reason"
+msgstr ""
+
+#: includes/devolucao.php:170
+msgid "Omie reason code"
+msgstr ""
+
+#: includes/devolucao.php:170
+msgid "Test the connection in the settings to choose from the Omie list."
+msgstr ""
+
+#: includes/devolucao.php:171
+msgid "Issue the return invoice?"
+msgstr ""
+
+#: includes/devolucao.php:172
+msgid "Omie registers the return of the chosen items (stock comes back) and issues the return invoice at the SEFAZ. An issued invoice cannot be undone here. The refund to the customer is done separately, in the order."
+msgstr ""
+
+#: includes/estoque.php:59
+msgid "stock"
+msgstr ""
+
+#. translators: 1: page, 2: total pages
+#: includes/estoque.php:100
+#, php-format
+msgid "Stock page %1$d of %2$d."
+msgstr ""
+
+#: includes/estoque.php:101
+#: includes/produtos.php:531
+msgid "Finished."
+msgstr ""
+
+#: includes/fila.php:29
+msgid "Omie: daily API call limit reached. Automatic retry after midnight."
+msgstr ""
+
+#. translators: %s: Omie error message
+#: includes/fila.php:45
+#, php-format
+msgid "Omie: temporary failure (%s). Automatic retry scheduled."
+msgstr ""
+
+#. translators: %s: products without NCM
+#: includes/fila.php:48
+#, php-format
+msgid "Omie: order not sent. %s. Fill in the product NCM: the order is sent automatically as soon as the NCM is saved (or use \"Retry\" in the Omie box of the order)."
+msgstr ""
+
+#. translators: 1: action (send, invoice, cancel), 2: error message
+#: includes/fila.php:53
+#, php-format
+msgid "Omie: could not %1$s (%2$s). Fix it and use \"Retry\" in the Omie box of the order."
+msgstr ""
+
+#: includes/fila.php:138
+msgid "Fill in NCM:"
+msgstr ""
+
+#. translators: 1: CNPJ, 2: Omie error
+#: includes/fila.php:159
+#, php-format
+msgid "CNPJ with letters (%1$s): %2$s If the customer already exists in Omie, check the record there."
+msgstr ""
+
+#. translators: %s: product names
+#: includes/fila.php:171
+#, php-format
+msgid "Product without NCM: %s"
+msgid_plural "Products without NCM: %s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: products and NCM
+#: includes/fila.php:177
+#, php-format
+msgid "NCM not found in the NCM table: %s"
+msgstr ""
+
+#: includes/fila.php:183
+msgid "Order without CPF/CNPJ"
+msgstr ""
+
+#: includes/fila.php:188
+msgid "Customer:"
+msgstr ""
+
+#. translators: 1: product, 2: error
+#: includes/fila.php:199
+#, php-format
+msgid "Product \"%1$s\": %2$s"
+msgstr ""
+
+#: includes/fila.php:203
+msgid "Omie bank account not set (WooCommerce → Settings → Integration → Omie)"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/fila.php:214
+#, php-format
+msgid "Omie: product \"%s\" was not in Omie; sending it again and retrying the order."
+msgstr ""
+
+#: includes/fila.php:220
+msgid "Order:"
+msgstr ""
+
+#. translators: %1$s: Omie order number, %2$s: environment
+#: includes/fila.php:237
+#, php-format
+msgid "Omie: sales order %1$s created (%2$s)."
+msgstr ""
+
+#. translators: %1$s: Omie order number, %2$s: environment
+#: includes/fila.php:239
+#, php-format
+msgid "Omie: sales order %1$s already existed and was linked (%2$s)."
+msgstr ""
+
+#: includes/fila.php:260
+msgid "Omie: the order date was in the past; the plugin updated it to today and is invoicing again."
+msgstr ""
+
+#: includes/fila.php:265
+msgid "Invoice:"
+msgstr ""
+
+#: includes/fila.php:269
+msgid "Omie: invoicing requested. The invoice comes back to the order as soon as it is authorized."
+msgstr ""
+
+#. translators: %s: error
+#: includes/fila.php:282
+#, php-format
+msgid "Omie: could not move the order to the delivery stage (%s)."
+msgstr ""
+
+#. translators: %s: stage code
+#: includes/fila.php:287
+#, php-format
+msgid "Omie: order moved to the delivery stage (%s)."
+msgstr ""
+
+#: includes/fila.php:298
+msgid "Invoice past the cancellation deadline: generate the return invoice in the Omie box of the order."
+msgstr ""
+
+#: includes/fila.php:300
+msgid "Omie: the invoice can no longer be cancelled (deadline passed). Use \"Generate return invoice\" in the Omie box of the order."
+msgstr ""
+
+#: includes/fila.php:303
+msgid "Cancel:"
+msgstr ""
+
+#: includes/fila.php:305
+msgid "Omie: order and invoice cancelled in Omie."
+msgstr ""
+
+#: includes/fila.php:305
+msgid "Omie: order deleted in Omie."
+msgstr ""
+
+#: includes/financeiro-extra.php:144
+msgid "Omie: payment fee not recorded: choose the expense category for fees in the Omie settings."
+msgstr ""
+
+#. translators: 1: order number, 2: payment method, 3: source of the fee
+#: includes/financeiro-extra.php:151
+#, php-format
+msgid "Payment fee · order #%1$s · %2$s · %3$s"
+msgstr ""
+
+#: includes/financeiro-extra.php:152
+msgid "amount informed by the payment provider"
+msgstr ""
+
+#: includes/financeiro-extra.php:152
+msgid "estimated by the rate set in the plugin"
+msgstr ""
+
+#. translators: %s: amount
+#: includes/financeiro-extra.php:163
+#, php-format
+msgid "Omie: payment fee of %s recorded as an expense in the bank account."
+msgstr ""
+
+#. translators: %s: error
+#: includes/financeiro-extra.php:166
+#, php-format
+msgid "Omie: could not record the payment fee (%s). Record it manually in Omie."
+msgstr ""
+
+#. translators: 1: order number, 2: payment method
+#: includes/financeiro.php:50
+#, php-format
+msgid "Paid in the store · order #%1$s · %2$s"
+msgstr ""
+
+#: includes/financeiro.php:56
+msgid "brand"
+msgstr ""
+
+#: includes/financeiro.php:56
+msgid "authorization"
+msgstr ""
+
+#. translators: %d: installment number
+#: includes/financeiro.php:63
+#, php-format
+msgid "Omie: receipt of installment %d settled in accounts receivable."
+msgstr ""
+
+#. translators: 1: installment number, 2: error
+#: includes/financeiro.php:66
+#, php-format
+msgid "Omie: could not settle the receipt of installment %1$d (%2$s). Settle it manually in Omie."
+msgstr ""
+
+#. translators: %d: installment number
+#: includes/financeiro.php:80
+#, php-format
+msgid "Omie: installment %d is still settled in Omie (integration switched off). Cancel the receipt manually in Omie accounts receivable."
+msgstr ""
+
+#. translators: %d: installment number
+#: includes/financeiro.php:95
+#, php-format
+msgid "Omie: receipt of installment %d cancelled in accounts receivable (settlement undone in the store)."
+msgstr ""
+
+#. translators: 1: installment number, 2: error
+#: includes/financeiro.php:100
+#, php-format
+msgid "Omie: could not cancel the receipt of installment %1$d (%2$s). Cancel it manually in Omie accounts receivable."
+msgstr ""
+
+#: includes/funcoes.php:106
+msgid "Test"
+msgstr ""
+
+#: includes/funcoes.php:106
+msgid "Production"
+msgstr ""
+
+#: includes/funcoes.php:174
+msgid "A saved Omie App Secret cannot be read because the WordPress security keys (salts) or AEESO_KEY changed. That environment is treated as not configured: paste the App Secret again in the settings."
+msgstr ""
+
+#. translators: %s: plugin version
+#: includes/funcoes.php:183
+#, php-format
+msgid "version %s"
+msgstr ""
+
+#: includes/funcoes.php:211
+msgid "Omie credentials missing (WooCommerce → Settings → Integration → Omie)."
+msgstr ""
+
+#: includes/funcoes.php:214
+msgid "Omie daily call limit reached for this app. It resets at midnight; pending sends resume automatically."
+msgstr ""
+
+#. translators: %d: minutes until Omie releases the API
+#: includes/funcoes.php:218
+#, php-format
+msgid "Omie paused for usage limit (releases in %d min)"
+msgstr ""
+
+#: includes/funcoes.php:243
+msgid "No records"
+msgstr ""
+
+#: includes/funcoes.php:258
+msgid "Fill in the CFOP of the product in Omie (product registration or tax scenario), or set the default CFOP in the plugin settings. The plugin retries the invoice automatically every 6 hours."
+msgstr ""
+
+#: includes/funcoes.php:264
+msgid "The company registration of this Omie app is not finished: open the app in Omie, complete the company data and try again."
+msgstr ""
+
+#: includes/funcoes.php:266
+msgid "Omie test apps expire after 7 days: ask Omie support to extend it or create a new test app and paste the new keys."
+msgstr ""
+
+#: includes/funcoes.php:267
+msgid "Check that App Key and App Secret were copied from the right app and that the app is active in Omie."
+msgstr ""
+
+#. translators: 1: order number, 2: store name
+#: includes/funcoes.php:303
+#, php-format
+msgid "[Omie] Order #%1$s needs attention · %2$s"
+msgstr ""
+
+#. translators: 1: order number, 2: Omie order number, 3: error with guidance, 4: order edit link
+#: includes/funcoes.php:306
+#, php-format
+msgid ""
+"The Omie integration of order #%1$s stopped and needs an action.\n"
+"\n"
+"Omie order: %2$s\n"
+"What Omie said: %3$s\n"
+"\n"
+"After fixing it, the plugin retries automatically (every 6 hours for up to 7 days), or use \"Retry\" in the order:\n"
+"%4$s"
+msgstr ""
+
+#: includes/nf-email.php:18
+msgid "Invoice (NF-e) of the order"
+msgstr ""
+
+#: includes/nf-email.php:19
+msgid "Sent to the customer when the NF-e of the order is authorized in Omie, with the DANFE (PDF) and the XML attached."
+msgstr ""
+
+#: includes/nf-email.php:24
+msgid "Invoice for your order #{order_number}"
+msgstr ""
+
+#: includes/nf-email.php:25
+msgid "Your invoice is ready"
+msgstr ""
+
+#. translators: %s: e-mail
+#: includes/nf-email.php:41
+#, php-format
+msgid "Invoice e-mail sent to %s with DANFE and XML attached."
+msgstr ""
+
+#. translators: 1: invoice number, 2: order number
+#: includes/nf-email.php:74
+#: includes/nf-email.php:85
+#, php-format
+msgid "The invoice (NF-e %1$s) of your order #%2$s was issued. The DANFE (PDF) and the XML are attached to this e-mail."
+msgstr ""
+
+#: includes/nf-email.php:75
+msgid "You can also download them anytime in your account, in the order details."
+msgstr ""
+
+#. translators: %s: NF-e access key
+#: includes/nf-email.php:77
+#: includes/nf-email.php:87
+#, php-format
+msgid "Access key: %s"
+msgstr ""
+
+#: includes/nf.php:29
+msgid "Order is not in Omie yet."
+msgstr ""
+
+#: includes/nf.php:46
+msgid "Omie: the order/invoice was CANCELLED in Omie. Check whether the store order should also be cancelled and refunded."
+msgstr ""
+
+#. translators: %s: NF-e number
+#: includes/nf.php:61
+#, php-format
+msgid "Omie: NF-e %s authorized. DANFE and XML are available on the order (fetched from Omie on each click)."
+msgstr ""
+
+#: includes/nf.php:95
+msgid "Invoice file"
+msgstr ""
+
+#. translators: %s: host name
+#: includes/nf.php:97
+#, php-format
+msgid "Address not allowed (%s). Add the host with the aeeso_hosts_arquivos filter if it is from Omie."
+msgstr ""
+
+#: includes/nf.php:117
+msgid "Access denied."
+msgstr ""
+
+#: includes/nf.php:118
+msgid "This order does not have an invoice yet."
+msgstr ""
+
+#: includes/nf.php:130
+msgid "The invoice is temporarily unavailable. Try again in a few minutes."
+msgstr ""
+
+#: includes/nf.php:130
+msgid "You can also look it up by the access key on the NF-e portal:"
+msgstr ""
+
+#. translators: %s: NF-e number
+#: includes/nf.php:143
+#, php-format
+msgid "NF-e %s"
+msgstr ""
+
+#: includes/nf.php:143
+msgid "DANFE (PDF)"
+msgstr ""
+
+#: includes/produto.php:11
+msgid "0 · Domestic"
+msgstr ""
+
+#: includes/produto.php:12
+msgid "1 · Foreign, direct import"
+msgstr ""
+
+#: includes/produto.php:13
+msgid "2 · Foreign, bought in the domestic market"
+msgstr ""
+
+#: includes/produto.php:14
+msgid "3 · Domestic, import content above 40% and up to 70%"
+msgstr ""
+
+#: includes/produto.php:15
+msgid "4 · Domestic, basic production processes"
+msgstr ""
+
+#: includes/produto.php:16
+msgid "5 · Domestic, import content up to 40%"
+msgstr ""
+
+#: includes/produto.php:17
+msgid "6 · Foreign, direct import, no domestic equivalent (CAMEX)"
+msgstr ""
+
+#: includes/produto.php:18
+msgid "7 · Foreign, domestic market, no domestic equivalent (CAMEX)"
+msgstr ""
+
+#: includes/produto.php:19
+msgid "8 · Domestic, import content above 70%"
+msgstr ""
+
+#: includes/produto.php:29
+msgid "Omie (tax)"
+msgstr ""
+
+#: includes/produto.php:39
+msgid "Required to issue the invoice. 8 digits. Without NCM the order is not sent to Omie and the store shows which product to fix."
+msgstr ""
+
+#: includes/produto.php:41
+msgid "CEST"
+msgstr ""
+
+#: includes/produto.php:42
+msgid "7 digits. Only for products under tax substitution (ICMS-ST)."
+msgstr ""
+
+#: includes/produto.php:44
+#: includes/produtos.php:208
+msgid "Origin"
+msgstr ""
+
+#: includes/produto.php:45
+#: includes/produtos.php:209
+msgid "Unit"
+msgstr ""
+
+#: includes/produto.php:46
+msgid "Net weight (kg)"
+msgstr ""
+
+#: includes/produto.php:47
+msgid "Without packaging. Empty = uses the product weight."
+msgstr ""
+
+#: includes/produto.php:62
+msgid "NCM must have 8 digits (e.g. 1806.32.10)."
+msgstr ""
+
+#: includes/produto.php:68
+msgid "CEST must have 7 digits (e.g. 17.001.00)."
+msgstr ""
+
+#: includes/produto.php:71
+msgid "Invalid origin."
+msgstr ""
+
+#: includes/produto.php:72
+msgid "Invalid unit."
+msgstr ""
+
+#: includes/produto.php:76
+msgid "Invalid net weight (kg, from 0 to 1000)."
+msgstr ""
+
+#: includes/produtos.php:55
+msgid "Omie product without code."
+msgstr ""
+
+#: includes/produtos.php:72
+#: includes/produtos.php:469
+msgid "no NCM"
+msgstr ""
+
+#: includes/produtos.php:127
+msgid "Kit not in Omie yet."
+msgstr ""
+
+#. translators: 1: component name, 2: error
+#: includes/produtos.php:144
+#, php-format
+msgid "Kit item \"%1$s\": %2$s"
+msgstr ""
+
+#: includes/produtos.php:209
+msgid "Net weight"
+msgstr ""
+
+#: includes/produtos.php:210
+msgid "Gross weight"
+msgstr ""
+
+#: includes/produtos.php:210
+msgid "Dimensions"
+msgstr ""
+
+#: includes/produtos.php:211
+msgid "Description"
+msgstr ""
+
+#: includes/produtos.php:212
+msgid "Category (by Omie family)"
+msgstr ""
+
+#: includes/produtos.php:212
+#: includes/produtos.php:665
+#: includes/produtos.php:674
+msgid "Price"
+msgstr ""
+
+#: includes/produtos.php:213
+msgid "Photos"
+msgstr ""
+
+#. translators: %s: Omie codes of the kit items
+#: includes/produtos.php:316
+#, php-format
+msgid "kit not filled, items not linked in the store: %s"
+msgstr ""
+
+#: includes/produtos.php:316
+msgid "Kit composition"
+msgstr ""
+
+#: includes/produtos.php:371
+msgid "Product from Omie"
+msgstr ""
+
+#: includes/produtos.php:376
+msgid "Could not create the product in the store."
+msgstr ""
+
+#. translators: 1: page, 2: total pages, 3: products read
+#: includes/produtos.php:435
+#, php-format
+msgid "Omie page %1$d of %2$d read (%3$d products so far)."
+msgstr ""
+
+#: includes/produtos.php:438
+msgid "Analysis finished."
+msgstr ""
+
+#. translators: 1: Omie code, 2: error
+#: includes/produtos.php:485
+#, php-format
+msgid "Omie %1$s: %2$s"
+msgstr ""
+
+#. translators: %s: list of fields
+#: includes/produtos.php:492
+#, php-format
+msgid "filled from Omie: %s"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/produtos.php:497
+#, php-format
+msgid "%s: not found in the store."
+msgstr ""
+
+#. translators: %s: product name
+#: includes/produtos.php:502
+#, php-format
+msgid "Nothing to fill: %s"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/produtos.php:509
+#, php-format
+msgid "Created as draft: %s"
+msgstr ""
+
+#. translators: %s: Omie product code
+#: includes/produtos.php:511
+#, php-format
+msgid "Linked: %s"
+msgstr ""
+
+#. translators: 1: product name, 2: reason
+#: includes/produtos.php:518
+#, php-format
+msgid "Skipped %1$s (%2$s)."
+msgstr ""
+
+#. translators: %s: product name
+#: includes/produtos.php:524
+#, php-format
+msgid "Sent: %s"
+msgstr ""
+
+#: includes/produtos.php:541
+msgid "Fields to bring from Omie"
+msgstr ""
+
+#: includes/produtos.php:544
+msgid "Only where the store is empty"
+msgstr ""
+
+#: includes/produtos.php:544
+msgid "Replace the store data with the Omie data"
+msgstr ""
+
+#: includes/produtos.php:546
+msgid "Origin 0 (national) and unit UN are the default values and count as empty. In variable products, weight, dimensions, GTIN and price go to the variation with the same SKU. Photos replace the main image and the gallery. Omie kits always fill the Kit (Omie) tab when all kit items are linked in the store (select the items together with the kit); a kit already set up in the store is kept."
+msgstr ""
+
+#: includes/produtos.php:550
+msgid "Sync stock with Omie?"
+msgstr ""
+
+#: includes/produtos.php:551
+msgid "The stock of every linked product will be replaced by the Omie stock: physical minus committed, minus store orders not yet sent to Omie. Products that are not linked are not changed. It runs in the background and you can follow the progress."
+msgstr ""
+
+#: includes/produtos.php:552
+#: includes/produtos.php:697
+msgid "Sync stock"
+msgstr ""
+
+#: includes/produtos.php:564
+msgid "Fill in the Omie keys first (WooCommerce → Settings → Integration → Omie)."
+msgstr ""
+
+#: includes/produtos.php:565
+msgid "A synchronization is already running. Wait for it to finish."
+msgstr ""
+
+#: includes/produtos.php:568
+msgid "Reading the Omie products"
+msgstr ""
+
+#: includes/produtos.php:576
+msgid "Bringing products from Omie"
+msgstr ""
+
+#: includes/produtos.php:576
+msgid "Filling products with Omie data"
+msgstr ""
+
+#: includes/produtos.php:576
+msgid "Sending products to Omie"
+msgstr ""
+
+#: includes/produtos.php:577
+msgid "Select at least one product."
+msgstr ""
+
+#: includes/produtos.php:578
+msgid "Select at least one field to bring from Omie."
+msgstr ""
+
+#: includes/produtos.php:584
+msgid "Updating stock from Omie"
+msgstr ""
+
+#: includes/produtos.php:608
+msgid "created as draft"
+msgstr ""
+
+#: includes/produtos.php:608
+msgid "linked"
+msgstr ""
+
+#: includes/produtos.php:608
+msgid "sent"
+msgstr ""
+
+#: includes/produtos.php:609
+msgid "stock updated"
+msgstr ""
+
+#: includes/produtos.php:609
+msgid "stock unchanged"
+msgstr ""
+
+#: includes/produtos.php:609
+msgid "not linked"
+msgstr ""
+
+#: includes/produtos.php:610
+msgid "filled from Omie"
+msgstr ""
+
+#: includes/produtos.php:610
+msgid "nothing to fill"
+msgstr ""
+
+#: includes/produtos.php:611
+msgid "skipped"
+msgstr ""
+
+#: includes/produtos.php:611
+msgid "errors"
+msgstr ""
+
+#. translators: %s: environment
+#: includes/produtos.php:617
+#, php-format
+msgid "Environment: %s. The store owns the catalog: linked products keep name, price and photos of the store. Products that exist only in Omie come in as drafts, for you to review and publish. Store and Omie products are matched by integration code and, if there is none, by SKU = Omie product code."
+msgstr ""
+
+#: includes/produtos.php:635
+msgid "Details"
+msgstr ""
+
+#: includes/produtos.php:639
+msgid "1. Analyze"
+msgstr ""
+
+#: includes/produtos.php:639
+msgid "Reads all products from Omie and compares them with the store. Nothing is changed."
+msgstr ""
+
+#: includes/produtos.php:640
+msgid "Analyze products"
+msgstr ""
+
+#. translators: 1: date, 2: environment
+#: includes/produtos.php:641
+#, php-format
+msgid "Last analysis: %1$s (%2$s)"
+msgstr ""
+
+#: includes/produtos.php:642
+msgid "Brings the stock of all linked products from Omie now (physical minus committed minus store orders not yet sent). Products not linked are not touched."
+msgstr ""
+
+#: includes/produtos.php:643
+msgid "Sync stock now"
+msgstr ""
+
+#. translators: %d: number of products not shown
+#: includes/produtos.php:658
+#, php-format
+msgid "Showing 500; %d more are not listed and are not selected."
+msgstr ""
+
+#: includes/produtos.php:664
+msgid "Only in Omie"
+msgstr ""
+
+#: includes/produtos.php:664
+msgid "They will be created in the store as drafts with name, SKU, price, description, weight, dimensions, GTIN, tax data, category (by Omie family, when a category with the same name exists) and photos. Review and publish them afterwards."
+msgstr ""
+
+#: includes/produtos.php:665
+msgid "Bring selected as drafts"
+msgstr ""
+
+#: includes/produtos.php:665
+#: includes/produtos.php:678
+#: includes/produtos.php:682
+msgid "Omie code"
+msgstr ""
+
+#: includes/produtos.php:665
+msgid "Family"
+msgstr ""
+
+#: includes/produtos.php:668
+msgid "In both, not linked yet"
+msgstr ""
+
+#: includes/produtos.php:668
+msgid "Same product found by SKU or integration code. Linking connects them and brings from Omie the fields you choose below. Nothing is changed in Omie, and the store stops creating a duplicate there."
+msgstr ""
+
+#: includes/produtos.php:669
+msgid "Link selected"
+msgstr ""
+
+#: includes/produtos.php:669
+#: includes/produtos.php:678
+msgid "Store product"
+msgstr ""
+
+#: includes/produtos.php:669
+msgid "Store price"
+msgstr ""
+
+#: includes/produtos.php:669
+msgid "Omie product"
+msgstr ""
+
+#: includes/produtos.php:669
+msgid "Omie price"
+msgstr ""
+
+#: includes/produtos.php:673
+msgid "Only in the store"
+msgstr ""
+
+#: includes/produtos.php:673
+msgid "They will be created in Omie with the store data (name, SKU, price, NCM, CEST, origin, unit, GTIN, weights, dimensions and family by category). Products without NCM are skipped: fill in the NCM first."
+msgstr ""
+
+#: includes/produtos.php:674
+msgid "Send selected to Omie"
+msgstr ""
+
+#: includes/produtos.php:674
+msgid "Status"
+msgstr ""
+
+#: includes/produtos.php:674
+msgid "Can be sent?"
+msgstr ""
+
+#: includes/produtos.php:675
+msgid "yes"
+msgstr ""
+
+#: includes/produtos.php:677
+msgid "Already linked"
+msgstr ""
+
+#: includes/produtos.php:677
+msgid "These go to Omie with the orders and receive stock from Omie. To bring data from Omie to them (e.g. a missing NCM), select the products and the fields."
+msgstr ""
+
+#: includes/produtos.php:678
+msgid "Fill selected with Omie data"
+msgstr ""
+
+#: includes/produtos.php:682
+msgid "Ignored: they are not brought to the store."
+msgstr ""
+
+#. translators: %s: Omie product code
+#: includes/produtos.php:712
+msgid "Linked"
+msgstr ""
+
+#. translators: %s: Omie product code
+#: includes/produtos.php:712
+#, php-format
+msgid "code %s"
+msgstr ""
+
+#: includes/produtos.php:714
+#: includes/produtos.php:715
+msgid "Not in Omie"
+msgstr ""
+
+#: includes/produtos.php:715
+msgid "goes with the first order or by \"Send to Omie\""
+msgstr ""
+
+#: includes/produtos.php:721
+msgid "imported from Omie"
+msgstr ""
+
+#: includes/produtos.php:725
+#: includes/produtos.php:754
+msgid "Update stock from Omie"
+msgstr ""
+
+#. translators: %d: number of products
+#: includes/produtos.php:733
+#, php-format
+msgid "%d product queued for Omie. The Omie column updates in a few moments."
+msgid_plural "%d products queued for Omie. The Omie column updates in a few moments."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: date
+#: includes/produtos.php:747
+#, php-format
+msgid "Imported from Omie on %s. Review photos, description and categories before publishing."
+msgstr ""
+
+#. translators: %s: date
+#: includes/produtos.php:750
+#, php-format
+msgid "Stock from Omie: %s"
+msgstr ""
+
+#: includes/produtos.php:753
+msgid "Send to Omie now"
+msgstr ""
+
+#. translators: %s: Omie product code
+#: includes/produtos.php:767
+#, php-format
+msgid "Product sent to Omie (code %s)."
+msgstr ""
+
+#. translators: 1: stock before, 2: stock now
+#: includes/produtos.php:773
+#, php-format
+msgid "Stock updated from Omie: %1$s → %2$s."
+msgstr ""
+
+#: includes/travas.php:14
+msgid "Tax data (NCM, CEST, origin, unit, net weight)"
+msgstr ""
+
+#: includes/travas.php:15
+msgid "Gross weight and dimensions"
+msgstr ""
+
+#: includes/travas.php:50
+msgid "Comes from Omie. Change it in Omie and the store updates by itself."
+msgstr ""
+
+#. translators: %s: list of fields
+#: includes/travas.php:82
+#, php-format
+msgid "Omie: %s not changed. These fields come from Omie: change them in Omie and the store updates by itself."
+msgstr ""
+
+#: includes/travas.php:105
+#: includes/travas.php:144
+msgid "product from Omie"
+msgstr ""
+
+#: includes/webhook.php:24
+msgid "notice"
+msgstr ""
+
+#: includes/webhook.php:24
+msgid "Omie test"
+msgstr ""
+
+#. translators: %s: store name
+#: includes/webhook.php:85
+#, php-format
+msgid "[Omie] Omie stopped sending notices to the store · %s"
+msgstr ""
+
+#. translators: 1: date of the last order sent, 2: last notice received, 3: webhook URL, 4: plugin overview URL
+#: includes/webhook.php:88
+#, php-format
+msgid ""
+"Orders are being sent to Omie, but no notice came back since %1$s (last notice: %2$s).\n"
+"\n"
+"Without these notices the store does not learn when an invoice is issued, stock changes or an order moves in Omie (the hourly check still catches up, but slower).\n"
+"\n"
+"Check in Omie Developer → your app → Webhook that the address is exactly:\n"
+"%3$s\n"
+"\n"
+"Then click \"Send test\" there. Details:\n"
+"%4$s"
+msgstr ""
+
+#: includes/webhook.php:89
+msgid "never"
+msgstr ""
